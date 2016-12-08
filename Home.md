@@ -11,6 +11,7 @@ Tra quelle che pensiamo siano le più utili abbiamo:
 ###**~ Nei prossimi aggiornamenti ~**
 Release in tempi brevi:
 - Possibilità di giustificare
+`<br>`
 In sviluppo:
 - Visualizzazione dei professori
 - Possibilità di chiedere un un colloquio
