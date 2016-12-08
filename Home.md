@@ -11,7 +11,7 @@ Tra quelle che pensiamo siano le più utili abbiamo:
 Per ora non sono in progetto altri features gratuite
 
 ###**~ Comprando la versione PRO* ~**
-Comprando la versione PRO a 19.99€ bimensili otterrete la possibilità di visualizzare automaticamente la media dei vostri vot.
+Comprando la versione PRO a 19.99€ bimensili otterrete la possibilità di visualizzare automaticamente la media dei vostri voti.
 
 
 
