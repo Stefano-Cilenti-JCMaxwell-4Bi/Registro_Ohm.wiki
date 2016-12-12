@@ -1,5 +1,12 @@
 ``# Contenuti ipotetici dell'applicazione:
+ Specifiche interne
+Il programma sarà sviluppato interamente in JAVA per far si che possa essere utilizzato su qualsiasi sitema operativo.
+Tutti i dati verranno salvati su un server e anche nella macchina dell'utente, con la possibilità di scaricare tutti i sulla macchina.
+Questo per permettere di visualizzare i dati offline e fornire una sorta di backup.
+
+
 ###**~ Versione 1 ~**
+
 Nella prima versione abbiamo intenzione di aggiungere quasi tutte le features, scartando quelle che non sono di prima necessità. 
 Tra quelle che pensiamo siano le più utili abbiamo:
 - Possibilità di caricare i voti (Per professori)
