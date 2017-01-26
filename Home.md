@@ -3,16 +3,13 @@ Specifiche per Studenti:
 * Possibilità di visualizzare i voti e del calcolo automatico della media.
 * Possibilità di visualizzare assenze e/o ritardi con la possibilità di giustificare.
 * Possibilità di visualizzare i propri dati personali.
-*
+* Possibilità di visualizzare/modificare i dati di accesso al proprio registro.
 
-###**~ Nei prossimi aggiornamenti ~**
-Release in tempi brevi:
-- Possibilità di giustificare
-
-In sviluppo:
-- Visualizzazione dei professori
-- Possibilità di chiedere un un colloquio
-- Aggiornamenti interfaccia grafica
+Specifiche per Professori:
+* Possibilità di aggiungere/visualizzare voti a tutti gli alunni di tutte le classi.
+* Possibilità di visualizzare i dati anagrafici dei propri studenti.
+* Possibilità di modifica dei propri dati.
+* Possibilità di richiedere un colloquio per i propri studenti.
 
 # specifiche esterne
 Il programma sarà sviluppato interamente in JAVA per far si che possa essere utilizzato su qualsiasi sitema operativo.
