@@ -11,7 +11,7 @@ Specifiche per Professori:
 * Possibilità di modifica dei propri dati.
 * Possibilità di richiedere un colloquio per i propri studenti.
 
-# specifiche esterne
+# specifiche interne
 Il programma sarà sviluppato interamente in JAVA per far si che possa essere utilizzato su qualsiasi sitema operativo.
 Tutti i dati verranno salvati su un server e anche nella macchina dell'utente, con la possibilità di scaricare tutti i sulla macchina.
 Questo per permettere di visualizzare i dati offline e fornire una sorta di backup.
