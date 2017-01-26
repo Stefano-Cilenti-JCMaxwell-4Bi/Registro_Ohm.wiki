@@ -1,8 +1,8 @@
 # specifiche esterne
 Specifiche per Studenti:
-*Possibilità di visualizzare i voti e del calcolo automatico della media.
-*Possibilità di visualizzare assenze e/o ritardi con la possibilità di giustificare.
-*Possibilità di visualizzare i propri dati personali.
+* Possibilità di visualizzare i voti e del calcolo automatico della media.
+* Possibilità di visualizzare assenze e/o ritardi con la possibilità di giustificare.
+* Possibilità di visualizzare i propri dati personali.
 *
 
 ###**~ Nei prossimi aggiornamenti ~**
