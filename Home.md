@@ -12,6 +12,7 @@ Specifiche per Professori:
 * Possibilità di richiedere un colloquio per i propri studenti.
 
 # specifiche interne
-Il programma sarà sviluppato interamente in JAVA per far si che possa essere utilizzato su qualsiasi sitema operativo.
-Tutti i dati verranno salvati su un server e anche nella macchina dell'utente, con la possibilità di scaricare tutti i sulla macchina.
-Questo per permettere di visualizzare i dati offline e fornire una sorta di backup.
+* Il registro verrà scritto in JAVA.
+* I dati verranno salvati sia su server che offline sul calcolatore.
+* Il registro permetterà di visualizzare una media calcolata automaticamente sia per la singola materia che generale.
+* Permetterà di visualizzare il calcolo automatico delle ore di assenza.
