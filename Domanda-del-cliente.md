@@ -1,0 +1,1 @@
+""Ipotetica domanda del cliente""
