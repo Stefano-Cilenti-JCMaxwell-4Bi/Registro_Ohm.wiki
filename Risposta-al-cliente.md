@@ -1,1 +1,0 @@
-""Risposta ipotetica al cliente""
